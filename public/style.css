@@ -1,0 +1,65 @@
+
+.hero {
+    min-height: 85vh !important;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.35),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url('./storage/images/inkhero.png') !important;
+
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 95px) !important;
+}
+
+body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Article cards */
+.card-img-top {
+    height: 220px !important;
+    object-fit: cover !important;
+}
+
+.card {
+    border: none !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    transition: transform 0.3s ease !important;
+}
+
+.card:hover {
+    transform: translateY(-5px) !important;
+}
+
+/* Logos */
+.logo {
+    font-size: 36px !important;
+    font-weight: 700 !important;
+    font-family: Georgia, serif !important;
+    color: #363532 !important;
+}
+
+.footlogo {
+    font-size: 36px !important;
+    font-weight: 700 !important;
+    font-family: Georgia, serif !important;
+    color: #f1ecdb !important;
+}
+
+/* Create article page */
+.heros {
+    min-height: 85vh !important;
+    padding: 40px 15px !important;
+    display: flex !important;
+    justify-content: center !important;
+    
+}
